@@ -1,0 +1,7 @@
+id,name,sku,productStatus,photoTarget,galleryCount,coverKey,price,views,orders
+1,Hyaluronic Glow Serum,HGS-001,Active,5,2,dreamDew,38,1200,9
+2,Vitamin C Brightening Serum,VCS-002,Active,5,2,vitaminC,42,980,8
+4,Eau de Parfum No.5 Noir,EPN-005,Active,6,4,noir,95,1500,33
+6,Bloom Eau de Parfum,BEP-006,Active,5,5,bloom,60,800,26
+8,Gilded Fragrance Duo,GFD-010,Active,5,3,gilded,120,600,4
+10,Amber Oud Cologne,AOC-009,Active,5,5,amber,85,1100,30

@@ -1,0 +1,14 @@
+node_modules
+dist
+*.tsbuildinfo
+
+# Local env / secrets — never commit your fal.ai key
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel
+
+# Editor / OS
+.DS_Store
